@@ -1,0 +1,72 @@
+Generate a complete frontend-only React project for a modern health monitoring dashboard with the following specifications:
+
+TECH STACK:
+- React
+- Tailwind CSS
+- Framer Motion
+- React Three Fiber (Three.js)
+- Chart.js or react-chartjs-2
+
+FEATURES:
+
+1. **3D Smartwatch (Generic, Apple Watch style as reference)**
+   - Display vitals on screen: BVP, EDA, Temperature, Accelerometer intensity
+   - Interactive 3D: hover → tilt, drag → spin, scroll → zoom
+   - Color swatches to change strap and watch body color in real-time
+   - Pulsing heart synced to BVP
+   - Rotating health risk ring (green → normal, yellow → warning, red → critical)
+   - PPG and ECG waveform animations on watch screen
+   - Use `.glb` 3D model for efficiency (fallback shapes if needed)
+   
+2. **Manual Input Panel (Left Side)**
+   - Inputs: BVP, EDA, Temperature, Activity dropdown (resting, walking, running, working, sleeping), optional accelerometer slider
+   - “Apply Vitals” button updates everything live:
+     - 3D watch display
+     - Analytics panel
+     - Anomaly detection simulation
+     - Severity & urgency (colors change dynamically)
+
+3. **Analytics Panel (Right Side)**
+   - Glassmorphism cards with gradient accents
+   - Floating widgets
+   - Live updating:
+     - Heart rate graph
+     - Temperature trend
+     - Stress index
+     - Anomaly detection indicator
+     - Health condition predictions (stress, fatigue, fever risk, irregular HR)
+     - Severity level (low, moderate, high, critical) with dynamic colors
+     - Urgency score badge with dynamic colors
+     - Baseline vs current comparison bars
+     - AI confidence percentage
+
+4. **Tabs**
+   - Live Dashboard
+   - Detailed Analytics
+   - History
+   - About section explaining:
+     - AI-based vital monitoring
+     - Anomaly detection
+     - Health prediction
+     - Wearable analytics
+     - Real-time visualization
+
+5. **Theme & UI**
+   - Dark/light theme toggle
+   - Responsive layout
+   - Smooth animations via Framer Motion
+
+6. **Additional Notes**
+   - Frontend-only (no backend, manual inputs drive all simulation and predictions)
+   - Ensure code is modular: separate components for Watch3D, VitalsInput, AnalyticsPanel, Tabs, ThemeToggle, ColorSwatches
+   - Include comments explaining key parts of the code for maintainability
+   - Use Tailwind classes efficiently and ensure full responsiveness
+
+Generate **all files required to run this project in Replit**, including:
+- App.jsx
+- index.jsx
+- components folder with all subcomponents
+- styles if needed
+- any helper functions for anomaly detection simulation and vitals update logic
+
+Make it **ready-to-run**, so that pasting into Replit will produce a functional dashboard with full interactivity, charts, and 3D smartwatch visualization.

@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For smooth layout transitions and glassmorphism panel animations"
+  "recharts": "For rendering complex health data charts (BVP, EDA, Temp trends)"
+  "three": "Required core library for 3D smartwatch rendering"
+  "@react-three/fiber": "React renderer for Three.js to build the 3D watch scene"
+  "@react-three/drei": "Helpful utilities and components for React Three Fiber (RoundedBox, Html, OrbitControls)"
+  "lucide-react": "Beautiful, consistent iconography for the dashboard UI"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility to resolve Tailwind class conflicts"
+
+images:
+  - path: "artifacts/health-dashboard/public/images/dashboard-bg.png"
+    description: "Deep dark futuristic background with subtle abstract glowing neon cyan and purple gradient meshes, very dark, clean professional medical tech vibe"
+    aspect_ratio: "16:9"
+
+notes:
+  - All data is simulated locally via React Context, no backend API needed.
+  - Three.js components require fixed dimensional containers to render correctly.
